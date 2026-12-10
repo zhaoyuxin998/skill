@@ -1,0 +1,32 @@
+[
+  {
+    "repository": "https://github.com/anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "source_path": "skills/canvas-design"
+  },
+  {
+    "repository": "https://github.com/heydamir/unslop",
+    "commit": "8091f22aaf303843caf45528541f746b4767e3de",
+    "source_path": "skills/unslop"
+  },
+  {
+    "repository": "https://github.com/nutlope/hallmark",
+    "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "source_path": "skills/hallmark"
+  },
+  {
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "commit": "7a2be2524d438f1b9518172cdefcafde63d8ef9a",
+    "source_path": ".claude/skills/ui-ux-pro-max"
+  },
+  {
+    "repository": "https://github.com/emilkowalski/skills",
+    "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+    "source_path": "skills"
+  },
+  {
+    "repository": "https://github.com/VoltAgent/awesome-design-md",
+    "commit": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+    "source_path": "design-md"
+  }
+]
