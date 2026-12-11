@@ -1,0 +1,3 @@
+interface:
+  display_name: "finesse-brief"
+  short_description: "将模糊想法整理为可开发的工作台方案，明确功能、页面结构和数据模型"

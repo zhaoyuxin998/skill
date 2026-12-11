@@ -1,0 +1,8 @@
+interface:
+  display_name: "finesse"
+  short_description: "打造精致的网页与移动端界面，涵盖品牌网站、工作台、后台和电商页面"
+  brand_color: "#C8FF4D"
+  default_prompt: "Use $finesse-ui to build a landing page with a real visual engine and zero AI-slop."
+
+policy:
+  allow_implicit_invocation: true

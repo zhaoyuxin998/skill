@@ -1,0 +1,3 @@
+interface:
+  display_name: "finesse-term"
+  short_description: "将日常界面描述转为准确的前端需求，解释网页与移动端术语及常见问题"
